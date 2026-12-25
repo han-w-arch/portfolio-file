@@ -538,7 +538,7 @@ let view='',drawerCat='all',colorMode='cat';const ss={get:k=>{try{return window[
 function show(v){for(const s of document.querySelectorAll('.view'))s.classList.toggle('on',s.id===v);view=v}
 let quietRoute=false;
 function route(){if(quietRoute){quietRoute=false;return}
- const h=location.hash.slice(1)||'drawer-all';
+ const h=location.hash.slice(1)||'cabinet';
  if(h.startsWith('drawer-')){const c=h.slice(7);openDrawer(GROUPS[c]?c:'all')}
  else if(byId[h])openFileInDrawer(h);
  else openCabinet();
